@@ -1,6 +1,0 @@
-{
-  "name": "자취방 선택 도우미",
-  "description": "발품 판 방을 한눈에 비교하는 자취방 선택 도우미",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
